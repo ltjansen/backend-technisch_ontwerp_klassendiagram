@@ -1,0 +1,30 @@
+	functionele eisen
+Een admin moet alle functionaliteiten in de app kunnen beheren.
+Een gebruiker/personeelslid moet de naam van een product kunnen zien.
+Een gebruiker moet de voorraad van een product kunnen inzien.
+Een gebruiker moet de verkochte hoeveelheid van een product kunnen inzien.
+Een gebruiker moet voor elk product kunnen zien met welke andere producten deze compatibel is.
+Een admin moet een overzicht van alle producten en hun kenmerken kunnen inzien.
+
+    niet-functionele eisen
+Een gebruiker moet een zoekfunctie kunnen gebruiken om een specifiek product op naam te kunnen vinden.
+Het systeem moet de zoekresultaten binnen 1 seconde teruggeven.
+Het systeem moet de gebruiker visueel duidelijk maken wanneer een zoekopdracht geen resultaten oplevert.
+Het systeem moet de voorraad van een product in real-time accuraat bijwerken.
+Het systeem moet elk kwartier een cloud-backup maken van alle productgegevens.
+Het systeem toont compatibele producten bij een specifiek product in het groen.
+Het systeem toont een productvoorraad van onder de 10 in het oranje.
+Het systeem toont een productvoorraad van onder de 5 in het rood.
+Het systeem maakt mogelijk om het totaaloverzicht van producten te sorteren op basis van hoeveelheid verkochte producten.
+
+	klassen
+1. product (abstract)
+        attributen: naam, voorraad, hoeveelheid verkocht
+2. tv
+        attributen: compatibiliteit (lijst producten)
+3. afstandsbediening
+        attributen: compatibiliteit (lijst producten)
+4. muurbeugel
+        attributen: compatibiliteit (lijst producten)
+5. ci-module
+        attributen: compatibiliteit (lijst producten)
